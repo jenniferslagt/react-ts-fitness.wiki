@@ -19,7 +19,7 @@ So I did the second option, because this is getting more popular.
 In the src folder, you can see the components written in TS. For using them, they need to be exported and imported. For example, see `Message.tsx`. Hereby you see the syntax of JSX, which describes the component UI with JavaScript and HTML. These functions will ofcourse be converted to JS.
 Note: the `App.tsx` is the root component and the `Message.tsx` is the child.
 
-## react-dom
+## Rendering web applications with react-dom
 My application is actually depending on two libraries: React and React-dom which can be seen in `package.json` under the dependencies. 
 In `main.tsx` you can see that the `App.tsx` is getting rendered inside the `<div id="root"></div>` (see `index.html`) by using `ReactDom.createRoot()`. This is used to render ***web applications*** inside the browsers. There's also react-native which is used for apps.
 

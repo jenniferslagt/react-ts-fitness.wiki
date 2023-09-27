@@ -22,3 +22,6 @@ Note: the `App.tsx` is the root component and the `Message.tsx` is the child.
 ## Rendering web applications with react-dom
 My application is actually depending on two libraries: React and React-dom which can be seen in `package.json` under the dependencies. 
 In `main.tsx` you can see that the `App.tsx` is getting rendered inside the `<div id="root"></div>` (see `index.html`) by using `ReactDom.createRoot()`. This is used to render ***web applications*** inside the browsers. There's also react-native which is used for apps.
+
+## Using Bootstrap
+Bootstrap is a popular CSS library that gives some CSS classes for styling.

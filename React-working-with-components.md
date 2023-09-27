@@ -6,5 +6,6 @@ You can also use empty angle brackets to use a fragment for wrapping its childre
 Unlike JS there are no for loops, but you can use the `.map()` arrow function to loop over an array. If you want to render a variable (or another value), use curly brackets when your inside the JSX html elements.
 
 ## Key props
-Each key property can be used to uniquely identify an element, for example each item inside an array. React needs this to keep track of the items. When you add, remove or edit item dynamically, React knows what part of the page should be updated. Mostly, this is an id.
+Each key property can be used to uniquely identify an element, for example each item inside an array. React needs this to keep track of the items. When you add, remove or edit item dynamically, React knows what part of the page should be updated. Mostly, this is an id. So a key is actually a string attribute on an element, for example:
+`<li key={item.id}>{item}</li>`
 

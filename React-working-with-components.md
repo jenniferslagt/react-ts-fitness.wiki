@@ -16,4 +16,5 @@ So in React each element has a "prop" called `onClick` where you can add a funct
 Note that you don't have to call the function by using parentheses, because that will be done later.
 
 ## Managing state
-
+Every element of component can have a state. That means that it can change over time. To do that you have to import a built-in function from React which is called `useState`. We call these imported functions hooks. This allows us to tap into built-in features in react.
+So with the state hook we can update the DOM. 

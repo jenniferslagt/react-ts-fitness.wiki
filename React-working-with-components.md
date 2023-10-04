@@ -9,3 +9,11 @@ Unlike JS there are no for loops, but you can use the `.map()` arrow function to
 Each key property can be used to uniquely identify an element, for example each item inside an array. React needs this to keep track of the items. When you add, remove or edit item dynamically, React knows what part of the page should be updated. Mostly, this is an id. So a key is actually a string attribute on an element, for example:
 `<li key={item.id}>{item}</li>`
 
+## Handling events
+So in React each element has a "prop" called `onClick` where you can add a function when the element is clicked. You can add the function `handleClick` to an element like this:
+`<button onClick={handleClick}></button>`
+
+Note that you don't have to call the function by using parentheses, because that will be done later.
+
+## Managing state
+

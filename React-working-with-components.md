@@ -37,3 +37,30 @@ const handleSelectedItem = (item: string) => {console.log(item);}
 which can be imported like this:
 `function ListGroup({items, heading, onSelectItem}: ListGroupProps)` followed by adding it on the onClick attribute.
 Remember to add `onSelectItem` to the ListGroupProps as well. 
+
+## Passing children
+Next to variables or functions, sometimes you want to pass HTML through Props. You can do this with the `children` prop! 
+For example:
+```
+import { ReactNode } from "react";
+
+interace Props {
+    children: ReactNode;
+}
+
+const Alert = ({ children }: Props) => {
+  return (
+    <div className="alert alert-primary">
+       {children}
+    </div>
+  )
+}
+```
+Note that the type of the children is `ReactNode`. A build in class from React which needs to be imported. By using this, you can pass HTML.
+And you can again import it like this:
+```
+<Alert>
+  Hello <span>World!</span>
+</Alert>
+```
+

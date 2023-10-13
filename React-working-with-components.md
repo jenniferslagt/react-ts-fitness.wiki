@@ -26,3 +26,14 @@ If you want to make your component more reusable and dynamic by adding variables
 which can be imported like this:
 `function ListGroup({items, heading}: ListGroupProps)`
 notice that these types are also defined in `ListGroupProps`. So by using props you can add data to the components.
+
+
+## Passing functions via props
+Most of the time you want to execute a function when you click on a button. You can pass functions through props the same you can do it with variables. Like this:
+```
+const handleSelectedItem = (item: string) => {console.log(item);}
+<ListGroup items={items} heading="Cities" onSelectItem={} />
+```
+which can be imported like this:
+`function ListGroup({items, heading, onSelectItem}: ListGroupProps)` followed by adding it on the onClick attribute.
+Remember to add `onSelectItem` to the ListGroupProps as well. 

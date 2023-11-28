@@ -47,12 +47,15 @@ As I told you, a con of using Redux is to write the boilerplate things. In order
 
 ## FYI: Some methods of the store object
 * With store.dispatch() you can pass an action. Like this
-`store.dispatch({`
-	`type: “bugAdded”,`
-	`payload: {`
-		`description: “Bug1”	`
-	`}`
-`})`
+```
+store.dispatch({
+	type: “bugAdded”,
+	payload: {
+		description: “Bug1”	
+	}
+})
+```
+
 You can see the state with console.log(store.getStater()) 
 * Whenever the store gets changed you want to refresh / re-render the UI. The subscribe() of the store is a function which gets called every time this changed. It works like this: store.subscribe(() => {
 	// this gets executed
